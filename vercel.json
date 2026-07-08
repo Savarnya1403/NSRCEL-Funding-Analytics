@@ -1,6 +1,5 @@
 {
   "version": 2,
-  "public": true,
   "builds": [
     {
       "src": "NSRCEL-Portfolio-Funding (1).html",
