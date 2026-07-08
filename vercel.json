@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "public": true,
+  "builds": [
+    {
+      "src": "NSRCEL-Portfolio-Funding (1).html",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "NSRCEL-Portfolio-Funding (1).html"
+    }
+  ]
+}
